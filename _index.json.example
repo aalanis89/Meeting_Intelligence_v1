@@ -1,0 +1,97 @@
+{
+  "meetings": [
+    {
+      "id": "2026-04-27_team-sync",
+      "date": "2026-04-27",
+      "type": "staff",
+      "title": "Team Sync Meeting",
+      "file": "notes/2026-04-27_team-sync.md",
+      "project": "",
+      "people": [
+        "Alice Johnson",
+        "Bob Smith"
+      ],
+      "projects": [
+        "Project Alpha"
+      ],
+      "action_count": 2
+    },
+    {
+      "id": "2026-04-25_alice-1on1",
+      "date": "2026-04-25",
+      "type": "1on1",
+      "title": "1:1 with Alice Johnson",
+      "file": "notes/2026-04-25_alice-1on1.md",
+      "project": "",
+      "people": [
+        "Alice Johnson"
+      ],
+      "projects": [
+        "Project Alpha",
+        "Initiative Beta"
+      ],
+      "action_count": 3
+    }
+  ],
+  "people": {
+    "Alice Johnson": [
+      "2026-04-27_team-sync",
+      "2026-04-25_alice-1on1"
+    ],
+    "Bob Smith": [
+      "2026-04-27_team-sync"
+    ]
+  },
+  "projects": {
+    "Project Alpha": [
+      "2026-04-27_team-sync",
+      "2026-04-25_alice-1on1"
+    ],
+    "Initiative Beta": [
+      "2026-04-25_alice-1on1"
+    ]
+  },
+  "action_items": [
+    {
+      "action": "Complete API documentation",
+      "owner": "Alice",
+      "due": "2026-05-01",
+      "status": "open",
+      "meeting_id": "2026-04-27_team-sync",
+      "date": "2026-04-27"
+    },
+    {
+      "action": "Review pull request #123",
+      "owner": "Bob",
+      "due": "2026-04-30",
+      "status": "open",
+      "meeting_id": "2026-04-27_team-sync",
+      "date": "2026-04-27"
+    },
+    {
+      "action": "Prepare Q2 planning presentation",
+      "owner": "Alice",
+      "due": "2026-05-05",
+      "status": "open",
+      "meeting_id": "2026-04-25_alice-1on1",
+      "date": "2026-04-25"
+    },
+    {
+      "action": "Schedule architecture review meeting",
+      "owner": "Alice",
+      "due": "Next week",
+      "status": "open",
+      "meeting_id": "2026-04-25_alice-1on1",
+      "date": "2026-04-25"
+    },
+    {
+      "action": "Update project timeline",
+      "owner": "Team",
+      "due": "TBD",
+      "status": "open",
+      "meeting_id": "2026-04-25_alice-1on1",
+      "date": "2026-04-25"
+    }
+  ],
+  "last_updated": "2026-04-27T14:23:15.123456"
+}

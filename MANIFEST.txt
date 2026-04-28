@@ -1,0 +1,49 @@
+Meeting Intelligence Skill Package
+==================================================
+Created: 2026-04-27 19:02:02
+Version: 1.0
+
+Contents:
+--------------------------------------------------
+
+Core Skill Files:
+  • .github/skills/meeting-intelligence/SKILL.md
+  • .github/skills/meeting-intelligence/scripts/meeting_processor.py
+
+Transcript Extraction Scripts:
+  • integrations/microsoft/scripts/transcript_reader.py
+  • integrations/microsoft/scripts/teams_transcript.py
+
+Templates & Examples:
+  • knowledge/meetings/_templates.md
+  • knowledge/meetings/notes/example-1on1-note.md
+  • knowledge/people/person-profile-template.md
+
+Documentation:
+  • STRUCTURE.md — Visual file structure & data flow
+  • PEOPLE_SETUP_GUIDE.md — Setting up people profiles & action item tracking
+
+Quick Start:
+--------------------------------------------------
+1. Copy files to your workspace maintaining the directory structure
+2. Read STRUCTURE.md to understand the architecture
+3. Read PEOPLE_SETUP_GUIDE.md to set up person profiles
+4. Customize PEOPLE_ALIASES in meeting_processor.py
+5. Process your first meeting transcript
+
+File Structure:
+--------------------------------------------------
+workspace-root/
+├── .github/skills/meeting-intelligence/
+│   ├── SKILL.md
+│   └── scripts/meeting_processor.py
+├── integrations/microsoft/scripts/
+│   ├── transcript_reader.py
+│   └── teams_transcript.py
+└── knowledge/
+    ├── meetings/
+    │   ├── notes/
+    │   ├── _index.json (auto-created)
+    │   └── _templates.md
+    └── people/
+        └── {person-name}.md
